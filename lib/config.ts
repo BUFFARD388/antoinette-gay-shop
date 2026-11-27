@@ -6,7 +6,7 @@ export const ACCROCHE =
 
 export const DATE_LIVRAISON_PREVUE = "1er trimestre 2027";
 
-export const EMAIL_CONTACT = "laurent-buffard@wanadoo.fr";
+export const EMAIL_CONTACT = "maisonantoinettegay@gmail.com";
 
 export const TELEPHONE_CONTACT = "06 87 76 33 40";
 export const ADRESSE_MAISON = "18, avenue Carnot, 69250 Neuville-sur-Saône";
