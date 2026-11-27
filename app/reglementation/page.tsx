@@ -47,7 +47,7 @@ export default function PageReglementation() {
           Vendre de l&apos;alcool en France, y compris en ligne, nécessite un permis d&apos;exploitation
           (licence de vente à emporter) ainsi que le statut d&apos;<strong>entrepositaire agréé</strong> auprès
           de la douane, qui autorise à produire, détenir et expédier des boissons soumises à accise. Ce
-          statut est en cours d&apos;obtention pour la Maison, et la production ne démarrera qu&apos;une fois
+          statut a été obtenu en novembre 2026, et la production ne démarrera qu&apos;une fois l&apos;alambic installé et
           l&apos;atelier prêt, courant 2027. C&apos;est pourquoi la précommande actuelle ne prend aucun
           paiement : c&apos;est une réservation de priorité, pas une vente. Le vrai paiement n&apos;interviendra
           qu&apos;une fois la Maison en règle.
@@ -92,7 +92,7 @@ export default function PageReglementation() {
         <h2 style={titre}>Données personnelles</h2>
         <p style={paragraphe}>
           Le formulaire de précommande collecte ton email et, si tu le renseignes, ton prénom et ton
-          téléphone. Ces informations servent uniquement à te recontacter au sujet de ta précommande et
+          téléphone, ainsi que la façon dont tu as connu la Maison et, pour un cadeau, le nom du destinataire. Ces informations servent uniquement à te recontacter au sujet de ta précommande et
           ne sont partagées avec aucun tiers. [À COMPLÉTER] Une politique de confidentialité complète
           (durée de conservation, droit d&apos;accès et de suppression RGPD) sera ajoutée avant l&apos;ouverture
           publique du site.
@@ -119,7 +119,7 @@ export default function PageReglementation() {
         <ul style={liste}>
           <li>
             <strong>Éditeur du site</strong> — {NOM_MAISON}, {DIRECTEUR_PUBLICATION}. Forme juridique
-            et numéro RCS : [À COMPLÉTER] une fois la structure juridique de la Maison immatriculée.
+            : entreprise individuelle (régime micro-entrepreneur).
             SIREN : {SIREN}. Adresse : {ADRESSE_MAISON}.
           </li>
           <li>
