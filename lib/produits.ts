@@ -273,6 +273,36 @@ export const produits: Produit[] = [
     },
   },
   {
+    slug: "pastis",
+    nom: "L'Apéro du Passage",
+    cuvee: "Cuvée IV",
+    sousTitreSEO: "Pastis Artisanal à l'Ancienne (Lyon)",
+    mention: "Le pastis à l'ancienne",
+    metaTitle: "Pastis Artisanal à l'Ancienne | L'Apéro du Passage - Lyon",
+    metaDescription:
+      "Un pastis artisanal à l'ancienne, 45 % vol., préparé au nord de Lyon. 100 bouteilles numérotées, à réserver gratuitement et sans engagement.",
+    categorie: "Pastis",
+    ingredients: "Anis et plantes du jardin",
+    description:
+      "Notre pastis à l'ancienne, pensé pour l'apéritif : à servir allongé d'eau fraîche, avec beaucoup de glaçons. Son nom rappelle le Passage Gay, sur la colline de Fourvière, dont la Maison tient le sien. Recette et étiquette en cours de finalisation : l'aspect définitif de la bouteille peut encore évoluer.",
+    prix: 3900,
+    stripePriceId: "price_REMPLACER_PASTIS",
+    image: "/images/pastis.jpg",
+    degre: 45,
+    format: "70cl",
+    type: "cuvee",
+    editionLimitee: 100,
+    accent: "#8a5a2b",
+    photos: ["/images/pastis.jpg"],
+    photosGenereesParIA: true, // visuel généré par IA : à remplacer par une vraie photo dès que la bouteille existe
+    // Cuvée IV ajoutée le 27/11/2026 à la demande de Laurent : pastis à 45 % vol.,
+    // 70 cl, 39 €, 100 bouteilles numérotées (compteur propre au slug "pastis"
+    // dans precommande_compteurs, créé automatiquement par creer_precommande à
+    // la première précommande). Pas encore de vraie photo (bouteille Gerardino
+    // pas reçue) : sans `photos`, la fiche affiche le sceau. À remplacer par
+    // de vraies photos dès que la bouteille étiquetée existe.
+  },
+  {
     slug: "coffret-decouverte",
     nom: "Coffret Découverte",
     cuvee: "Les trois cuvées",

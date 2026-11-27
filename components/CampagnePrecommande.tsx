@@ -30,7 +30,7 @@ const ETAPES = [
   {
     periode: "2026 — début 2027",
     titre: "Agrément & atelier",
-    texte: "Obtention du statut d'entrepositaire agréé, achat de l'alambic, travaux de l'atelier de production.",
+    texte: "Statut d'entrepositaire agréé obtenu et autorisation d'achat de l'alambic accordée (novembre 2026) : reste à recevoir l'alambic et à aménager l'atelier de production.",
   },
   {
     periode: "Début 2027",
@@ -371,6 +371,14 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
           </p>
         </div>
 
+        <p style={heroNouveaute}>
+          Nouveau :{" "}
+          <Link href="/produits/pastis" style={heroNouveauteLien}>
+            L&apos;Apéro du Passage
+          </Link>
+          , notre pastis à l&apos;ancienne (100 bouteilles numérotées).
+        </p>
+
         <div style={heroReassurance}>
           <p style={{ color: "#F3ECDA", fontWeight: 600, fontSize: 15.5, margin: "0 0 10px" }}>
             La toute première série est ouverte à la précommande !
@@ -389,7 +397,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
             Réserver ma bouteille (Gratuit)
           </a>
           <a href="#cuvees" style={btnHeroSecondaire}>
-            Découvrir nos 3 cuvées
+            Découvrir nos cuvées
           </a>
         </div>
 
@@ -899,6 +907,20 @@ const heroNoteReservation: React.CSSProperties = {
   maxWidth: 560,
   margin: "16px auto 0",
   textAlign: "center",
+};
+
+const heroNouveaute: React.CSSProperties = {
+  color: "#F3ECDA",
+  fontSize: 15,
+  lineHeight: 1.5,
+  margin: "14px 0 0",
+};
+
+const heroNouveauteLien: React.CSSProperties = {
+  color: "#e7cd93",
+  fontWeight: 700,
+  textDecoration: "underline",
+  textUnderlineOffset: 3,
 };
 
 const btnHeroPrincipal: React.CSSProperties = {
