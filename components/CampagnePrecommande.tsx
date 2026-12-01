@@ -557,6 +557,28 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
         </p>
       </section>
 
+      {/* Bloc "Dans la presse" ajouté le 02/12/2026 : article de la Tribune de Lyon du
+          30/11/2026 sur la Maison. On ne cite que le titre, le lien et une phrase de Laurent
+          (pas de reprise du texte du journal). */}
+      <section style={blocPresse}>
+        <p style={presseEyebrow}>Dans la presse</p>
+        <p style={presseTitre}>
+          <a
+            href="https://tribunedelyon.fr/restaurants-gastronomie/gin-lyonnais-antoinette-gay/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={presseLien}
+          >
+            Bientôt un gin en hommage à la propriétaire de la tour métallique de Fourvière, Antoinette Gay
+          </a>
+        </p>
+        <p style={presseSource}>La Tribune de Lyon, 30 novembre 2026</p>
+        <p style={presseCitation}>
+          « J&apos;aimerais coupler cette passion de la distillation avec l&apos;histoire familiale » — Laurent
+          Buffard
+        </p>
+      </section>
+
       {/* Formulaire / confirmation */}
       <section id="formulaire" style={{ marginTop: 64, scrollMarginTop: 24 }}>
         {succes ? (
@@ -921,6 +943,54 @@ const heroNouveauteLien: React.CSSProperties = {
   fontWeight: 700,
   textDecoration: "underline",
   textUnderlineOffset: 3,
+};
+
+const blocPresse: React.CSSProperties = {
+  marginTop: 48,
+  padding: "28px 20px",
+  textAlign: "center",
+  borderTop: "1px solid #e0d3ac",
+  borderBottom: "1px solid #e0d3ac",
+};
+
+const presseEyebrow: React.CSSProperties = {
+  fontFamily: "var(--font-ui), Arial, sans-serif",
+  fontSize: 13,
+  fontWeight: 600,
+  letterSpacing: 0.6,
+  color: "#93670f",
+  textTransform: "uppercase",
+  margin: "0 0 10px",
+};
+
+const presseTitre: React.CSSProperties = {
+  fontFamily: "var(--font-display), Georgia, serif",
+  fontSize: 21,
+  lineHeight: 1.4,
+  maxWidth: 640,
+  margin: "0 auto 8px",
+  textWrap: "balance",
+};
+
+const presseLien: React.CSSProperties = {
+  color: "#1F3D2E",
+  textDecoration: "underline",
+  textUnderlineOffset: 3,
+};
+
+const presseSource: React.CSSProperties = {
+  fontSize: 13,
+  color: "#5b6f63",
+  margin: "0 0 14px",
+};
+
+const presseCitation: React.CSSProperties = {
+  fontSize: 14.5,
+  fontStyle: "italic",
+  lineHeight: 1.6,
+  color: "#3f5346",
+  maxWidth: 560,
+  margin: "0 auto",
 };
 
 const btnHeroPrincipal: React.CSSProperties = {
