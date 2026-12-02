@@ -355,7 +355,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
               principe que sousTitreSEO sur les produits, voir
               CarteProduit.tsx) : le H1 ne portait jusque-là que le nom de la
               marque, sans indiquer l'activité — mot-clé réel et visible. */}
-          <span style={heroSousTitreH1}>Distillerie de Gin Artisanal à Lyon</span>
+          <span style={heroSousTitreH1}>Distillerie de Gin et Pastis Artisanaux à Lyon</span>
         </h1>
 
         <div style={{ marginTop: 10 }}>
