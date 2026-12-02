@@ -145,6 +145,10 @@ const CUVEES_RESUME = [
     slug: "decembre",
     texte: "Un hommage au vœu fait à Notre-Dame de Fourvière, tout près du Passage Gay, que Lyon célèbre chaque 8 décembre.",
   },
+  {
+    slug: "pastis",
+    texte: "Un pastis à l'ancienne, à l'anis et aux plantes du jardin, en hommage au Passage Gay. 100 bouteilles numérotées.",
+  },
 ];
 
 export default function PageHistoire() {
@@ -320,9 +324,9 @@ export default function PageHistoire() {
         </div>
       </section>
 
-      {/* Partie 3 — Les trois cuvées */}
+      {/* Partie 3 — Les quatre cuvées */}
       <section style={{ marginTop: 48 }}>
-        <h2 style={titre}>Trois cuvées, trois clins d&apos;œil à l&apos;histoire</h2>
+        <h2 style={titre}>Quatre cuvées, quatre clins d&apos;œil à l&apos;histoire</h2>
         <div style={{ display: "flex", flexDirection: "column", gap: 18, marginTop: 20 }}>
           {CUVEES_RESUME.map((item) => {
             const p = getProduitBySlug(item.slug);
