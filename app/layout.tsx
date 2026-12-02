@@ -14,14 +14,14 @@ export const metadata = {
   // Titre et description de la page d'accueil remplacés le 07/10/2026 à la
   // demande de Laurent (conseils SEO : "gin artisanal Lyon", "distillerie
   // française"). Toutes les autres pages définissent leur propre titre.
-  title: "Maison Antoinette Gay | Gin Artisanal Lyon & Distillerie",
+  title: "Maison Antoinette Gay | Gin & Pastis Artisanaux Lyon",
   description:
-    "Distillerie de gin artisanal au nord de Lyon. Nos gins français de caractère sont distillés en petites séries. Précommandes ouvertes pour début 2027 !",
+    "Distillerie artisanale au nord de Lyon : gins français de caractère et pastis à l'ancienne, distillés en petites séries. Précommandes ouvertes pour 2027 !",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: `${NOM_MAISON} — Gin artisanal de Lyon`,
+    title: `${NOM_MAISON} — Gin et pastis artisanaux de Lyon`,
     description: ACCROCHE,
     url: URL_SITE,
     siteName: NOM_MAISON,
@@ -31,7 +31,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${NOM_MAISON} — Gin artisanal de Lyon`,
+    title: `${NOM_MAISON} — Gin et pastis artisanaux de Lyon`,
     description: ACCROCHE,
     images: ["/images/hero-vue-tour.jpg"],
   },
