@@ -94,6 +94,13 @@ const PHOTOS_BANDEAU = [
     alt: "Photo d'époque de l'entrée du Passage Gay — restaurant, observatoire, vue merveilleuse",
   },
   {
+    archive: true,
+    nom: "La Tour en miniature",
+    href: "/notre-histoire",
+    src: "/images/histoire-miniature-tour-4-faces.jpg",
+    alt: "Miniature de la Tour Métallique de Fourvière, vendue autrefois dans le magasin de souvenirs de la famille, vue sous ses quatre faces",
+  },
+  {
     slug: "rhubarbe",
     nom: "Le Secret d'Antoinette",
     href: "/produits/rhubarbe",
