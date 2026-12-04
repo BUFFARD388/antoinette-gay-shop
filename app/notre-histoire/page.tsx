@@ -103,6 +103,7 @@ const GALERIE = [
   { src: "/images/histoire-photo-tour-metallique.jpg", legende: "La Tour Métallique de Fourvière achevée, telle que la connaissaient Pierre et Antoinette." },
   { src: "/images/histoire-panorama-plateforme.jpg", legende: "« Panorama pris de la Plate-Forme de la Tour métallique » — carte postale d'époque." },
   { src: "/images/histoire-carte-postale-couleur.jpg", legende: "« La Tour métallique » — carte postale colorisée d'époque." },
+  { src: "/images/histoire-miniature-tour-4-faces.jpg", legende: "Miniature de la Tour Métallique, vendue autrefois dans le magasin de souvenirs de la famille — les quatre faces de son socle. Le seul exemplaire que nous connaissons." },
   { src: "/images/histoire-vue-colline-lyon.jpg", legende: "Vue sur Lyon depuis la colline de Fourvière, le pavillon de la Tour à l'horizon." },
   { src: "/images/histoire-gravure-observatoire.jpg", legende: "« Observatoire & Passage Gay » — l'annonce d'époque promettant « le plus riche et le plus varié » des panoramas." },
   { src: "/images/histoire-carte-buchin-gay.jpg", legende: "Carte de la Tour Métallique, au nom de Buchin-Gay — le même nom que Pauline Gay Bûchin." },
@@ -175,18 +176,16 @@ export default function PageHistoire() {
           tout premiers à faire découvrir la colline de Fourvière aux voyageurs, gravissant les
           pentes avec eux pour leur montrer ce qu&apos;il appelait fièrement « la plus belle vue de
           Lyon ». Cette passion pour les hauteurs donne bientôt naissance au « Passage Gay », un
-          lieu unique mêlant curiosités, restaurant et un jardin suspendu nommé l&apos;Angélique —
+          lieu unique mêlant curiosités, restaurant et un observatoire —
           où Pierre organisait même des « cures de raisin », célébrant la générosité des fruits de
           ce terroir.
         </p>
         <p style={{ ...paragraphe, marginTop: 16 }}>
-          En 1878, à la mort de Pierre, sa veuve Antoinette Gay reprend seule les rênes. Femme de
-          caractère et visionnaire, c&apos;est elle qui négocie en 1891 la cession du terrain, avant
-          que notre famille ne participe activement à l&apos;aventure de la construction de la Tour
+          En 1878, à la mort de Pierre, sa veuve Antoinette Gay reprend seule les rênes du restaurant familial. Femme de
+          caractère et visionnaire, c&apos;est elle qui négocie en 1891 la concession du terrain, avant
+          que notre famille ne participe activement à l&apos;aventure de la Tour
           Métallique de Fourvière (1892-1894), cette tour de fer forgé qui domine encore aujourd&apos;hui
-          le ciel lyonnais. Antoinette y installe le restaurant familial au pied de ce monument
-          qu&apos;elle a rendu possible, et prend soin, dans les jardins suspendus de la colline, de
-          la terre et de l&apos;art de recevoir.
+          le ciel lyonnais.
         </p>
         <p style={{ ...paragraphe, marginTop: 16 }}>
           Si nos ancêtres ne distillaient pas encore, ils nous ont légué le plus précieux des
@@ -244,9 +243,7 @@ export default function PageHistoire() {
           tradition familiale, était cuisinier au restaurant Gay — et le couple aura deux filles.
           Le 11 décembre 1891, George Rusterholz et Antoinette Jonard, veuve Gay, signent
           l&apos;accord qui concède le terrain à la Société anonyme de la Tour métallique de
-          Fourvière, pour y bâtir la « dame de fer ». En échange, le restaurant Gay, à la base de
-          la tour, et la vente des cartes postales et des souvenirs restent à la famille
-          Rusterholz-Gay. Le terrain est concédé le 28 octobre 1892, la tour est inaugurée le 2 mai
+          Fourvière, pour y bâtir la « dame de fer ». En échange, la famille se voit confier la gestion des deux plates-formes de la Tour, et conserve la vente des cartes postales et des souvenirs. Le terrain est concédé le 28 octobre 1892, la tour est inaugurée le 2 mai
           1894 et ouverte au public le 3 mai, jour de l&apos;ouverture de l&apos;Exposition
           universelle de Lyon. En 1905, Antoinette en devient propriétaire, après en avoir possédé
           le terrain, le restaurant et le magasin de souvenirs. Elle s&apos;éteint en 1924, et la
@@ -300,23 +297,21 @@ export default function PageHistoire() {
                 Pauline, la fille d&apos;Antoinette, est devenue mon arrière-grand-mère. C&apos;est
                 sa fille, Lauraine, qui m&apos;a élevé. En retrouvant les vieilles photos de famille
                 oubliées dans un tiroir, une évidence m&apos;a frappé : cette histoire lyonnaise
-                méritait de revivre. En perpétuant cet héritage lyonnais, notre ambition est de
-                façonner un gin artisanal français d&apos;exception, que nous voulons faire
-                reconnaître comme un gin original et haut de gamme par les amateurs de spiritueux
+                méritait de revivre. En perpétuant cet héritage lyonnais, mon ambition est de façonner un gin et pastis artisanal français d&apos;exception, que je veux faire reconnaître comme un gin et pastis original haut de gamme par les amateurs de spiritueux
                 fins.
               </p>
               <p style={{ ...citationTexte, marginTop: 16 }}>
                 Amateur de spiritueux, j&apos;ai voulu faire infuser cet héritage familial dans des
-                gins artisanaux. Sans formation initiale, j&apos;apprends l&apos;art de la
+                produits artisanaux. Sans formation initiale, j&apos;apprends l&apos;art de la
                 distillation essai après essai, cuvée après cuvée, à l&apos;aide de mon alambic à
                 colonne à plateaux et de mon panier à gin. De la sélection rigoureuse de l&apos;alcool
-                surfin à l&apos;infusion délicate des fruits frais dans notre alambic, chaque étape
-                est pensée pour hisser nos cuvées parmi ce qui se fait de meilleur en gin français
+                surfin à l&apos;infusion délicate des fruits frais dans mon alambic, chaque étape
+                est pensée pour hisser mes cuvées parmi ce qui se fait de meilleur en gin et pastis français
                 artisanal.
               </p>
               <p style={{ ...citationTexte, marginTop: 16 }}>
-                Mon but ? Vous proposer un gin d&apos;exception, distillé au nord de Lyon avec le
-                genièvre et les fruits frais de notre jardin.
+                Mon but ? Vous proposer un gin et pastis d&apos;exception, distillé au nord de Lyon avec le
+                genièvre, l&apos;anis et les fruits frais de mon jardin.
               </p>
             </div>
             <p style={{ ...signatureNom, margin: "16px 0 0 0" }}>— Laurent, Fondateur</p>
