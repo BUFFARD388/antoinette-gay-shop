@@ -226,6 +226,16 @@ export default function PageHistoire() {
         <h2 style={{ ...titre, margin: "8px 0 12px" }}>
           Pierre Gay, Antoinette et la Tour Métallique de Fourvière
         </h2>
+        <div style={{ display: "flex", gap: 18, flexWrap: "wrap", alignItems: "flex-start", marginBottom: 24 }}>
+          <figure style={{ margin: 0, flex: "1 1 200px", maxWidth: 300 }}>
+            <PhotoZoom src="/images/histoire-pierre-gay.jpg" alt={"Portrait d'époque de Pierre Gay, carte de visite annotée « Le propriétaire, Mr Gay »"} style={photoEntiere} />
+            <figcaption style={galerieLegende}>Pierre Gay — carte de visite d&apos;époque, annotée « Le propriétaire, Mr Gay ».</figcaption>
+          </figure>
+          <figure style={{ margin: 0, flex: "1 1 200px", maxWidth: 300 }}>
+            <PhotoZoom src="/images/histoire-antoinette-gay.jpg" alt={"Portrait d'époque d'Antoinette Gay, carte de visite annotée « La propriétaire, Madame Gay »"} style={photoEntiere} />
+            <figcaption style={galerieLegende}>Antoinette Gay — carte de visite d&apos;époque, annotée « La propriétaire, Madame Gay ».</figcaption>
+          </figure>
+        </div>
         <p style={paragraphe}>
           Originaire de Condrieu, Pierre Gay s&apos;était fait une sorte de célébrité par la manière
           originale dont il exploitait son domaine de Fourvière : ses réclames, répandues à

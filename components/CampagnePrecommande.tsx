@@ -101,6 +101,20 @@ const PHOTOS_BANDEAU = [
     alt: "Miniature de la Tour Métallique de Fourvière, vendue autrefois dans le magasin de souvenirs de la famille, vue sous ses quatre faces",
   },
   {
+    archive: true,
+    nom: "Pierre Gay, le Passage Gay",
+    href: "/notre-histoire",
+    src: "/images/histoire-pierre-gay-bandeau.jpg",
+    alt: "Portrait d'époque de Pierre Gay, carte de visite annotée « Le propriétaire, Mr Gay »",
+  },
+  {
+    archive: true,
+    nom: "Antoinette Gay, la propriétaire",
+    href: "/notre-histoire",
+    src: "/images/histoire-antoinette-gay-bandeau.jpg",
+    alt: "Portrait d'époque d'Antoinette Gay, carte de visite annotée « La propriétaire, Madame Gay »",
+  },
+  {
     slug: "rhubarbe",
     nom: "Le Secret d'Antoinette",
     href: "/produits/rhubarbe",
