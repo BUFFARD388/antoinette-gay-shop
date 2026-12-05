@@ -309,7 +309,7 @@ export const produits: Produit[] = [
     categorie: "Coffret de gins aromatisés",
     ingredients: "Le Jardin de l'Angélique, Le Secret d'Antoinette, Le Vœu d'Antoinette",
     description:
-      "Les trois cuvées de la Maison en format 20cl, pour découvrir l'ensemble de la première série — Le Jardin de l'Angélique, Le Secret d'Antoinette, Le Vœu d'Antoinette.",
+      "Les trois gins de la Maison en format 20cl, pour découvrir les premières cuvées de gin — Le Jardin de l'Angélique, Le Secret d'Antoinette, Le Vœu d'Antoinette.",
     prix: 5900,
     stripePriceId: "price_REMPLACER_COFFRET",
     image: "/images/coffret-decouverte.jpg",
