@@ -188,7 +188,7 @@ export default function PageProduit({ params }: { params: { slug: string } }) {
               <p style={{ fontSize: 11.5, letterSpacing: 1, textTransform: "uppercase", color: "#93670f", margin: 0 }}>Qui était Pierre Gay ?</p>
               <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", margin: "6px 0 10px" }}>Pierre Gay et ses cures de raisin</h2>
               <p style={{ fontSize: 14.5, lineHeight: 1.6, margin: 0 }}>
-                Originaire de Condrieu, Pierre Gay fait découvrir la colline de Fourvière aux voyageurs et donne naissance au Passage Gay, où il organisait des « cures de raisin », célébrant la générosité des fruits de ce terroir. Cette cuvée au raisin leur rend hommage.
+                Originaire de Condrieu, Pierre Gay fait découvrir la colline de Fourvière aux voyageurs et donne naissance au Passage Gay, où il organisait des « cures de raisin », célébrant la générosité des fruits de ce terroir. Cette cuvée au raisin leur rend hommage. Tout près du restaurant Gay, entre celui-ci et l&apos;emplacement de la future Tour Métallique, se dressait la maison de l&apos;Angélique, une ancienne demeure dotée d&apos;une tour, dont cette cuvée reprend le nom.
               </p>
               <Link href="/notre-histoire" style={{ display: "inline-block", marginTop: 12, fontSize: 14, color: "#1F3D2E" }}>
                 Découvrir toute l&apos;histoire de la famille Gay →
