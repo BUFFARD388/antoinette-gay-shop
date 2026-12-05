@@ -152,6 +152,75 @@ export default function PageProduit({ params }: { params: { slug: string } }) {
         </div>
       </div>
 
+      {(produit.slug === "rhubarbe" || produit.slug === "decembre") && (
+        <section style={{ marginTop: 56 }}>
+          <div style={{ display: "flex", gap: 24, alignItems: "center", flexWrap: "wrap" }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/histoire-antoinette-gay.jpg"
+              alt="Portrait d'époque d'Antoinette Gay, carte de visite annotée « La propriétaire, Madame Gay »"
+              style={{ width: 150, height: "auto", flex: "0 0 150px", border: "1px solid #d9cfb4" }}
+            />
+            <div style={{ flex: "1 1 260px" }}>
+              <p style={{ fontSize: 11.5, letterSpacing: 1, textTransform: "uppercase", color: "#93670f", margin: 0 }}>Qui est Antoinette ?</p>
+              <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", margin: "6px 0 10px" }}>Antoinette Gay (1843 — 1924)</h2>
+              <p style={{ fontSize: 14.5, lineHeight: 1.6, margin: 0 }}>
+                Veuve de Pierre Gay en 1878, Antoinette reprend le restaurant familial du Passage Gay, puis négocie en 1891 la concession du terrain où sera bâtie la Tour Métallique de Fourvière. Elle devient propriétaire de la tour en 1905. Cette cuvée porte son nom.
+              </p>
+              <Link href="/notre-histoire" style={{ display: "inline-block", marginTop: 12, fontSize: 14, color: "#1F3D2E" }}>
+                Découvrir toute l&apos;histoire de la famille Gay →
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {produit.slug === "fragola" && (
+        <section style={{ marginTop: 56 }}>
+          <div style={{ display: "flex", gap: 24, alignItems: "center", flexWrap: "wrap" }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/histoire-pierre-gay.jpg"
+              alt="Portrait d'époque de Pierre Gay, carte de visite annotée « Le propriétaire, Mr Gay »"
+              style={{ width: "100%", maxWidth: 170, height: "auto", flex: "0 1 170px", border: "1px solid #d9cfb4" }}
+            />
+            <div style={{ flex: "1 1 260px" }}>
+              <p style={{ fontSize: 11.5, letterSpacing: 1, textTransform: "uppercase", color: "#93670f", margin: 0 }}>Qui était Pierre Gay ?</p>
+              <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", margin: "6px 0 10px" }}>Pierre Gay et ses cures de raisin</h2>
+              <p style={{ fontSize: 14.5, lineHeight: 1.6, margin: 0 }}>
+                Originaire de Condrieu, Pierre Gay fait découvrir la colline de Fourvière aux voyageurs et donne naissance au Passage Gay, où il organisait des « cures de raisin », célébrant la générosité des fruits de ce terroir. Cette cuvée au raisin leur rend hommage.
+              </p>
+              <Link href="/notre-histoire" style={{ display: "inline-block", marginTop: 12, fontSize: 14, color: "#1F3D2E" }}>
+                Découvrir toute l&apos;histoire de la famille Gay →
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {produit.slug === "pastis" && (
+        <section style={{ marginTop: 56 }}>
+          <div style={{ display: "flex", gap: 24, alignItems: "center", flexWrap: "wrap" }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/histoire-hotes-passage-gay.jpg"
+              alt="Portraits d'époque de Pierre et d'Antoinette Gay, les hôtes du Passage Gay"
+              style={{ width: "100%", maxWidth: 320, height: "auto", flex: "0 1 320px", border: "1px solid #d9cfb4" }}
+            />
+            <div style={{ flex: "1 1 260px" }}>
+              <p style={{ fontSize: 11.5, letterSpacing: 1, textTransform: "uppercase", color: "#93670f", margin: 0 }}>Les hôtes du Passage</p>
+              <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", margin: "6px 0 10px" }}>Pierre et Antoinette Gay</h2>
+              <p style={{ fontSize: 14.5, lineHeight: 1.6, margin: 0 }}>
+                Pierre, puis Antoinette Gay, ont accueilli voyageurs et Lyonnais au Passage Gay, entre panorama, restaurant et observatoire. Le nom de cette cuvée perpétue cet esprit d&apos;accueil.
+              </p>
+              <Link href="/notre-histoire" style={{ display: "inline-block", marginTop: 12, fontSize: 14, color: "#1F3D2E" }}>
+                Découvrir toute l&apos;histoire de la famille Gay →
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
+
       {(produit.ginTonic || produit.cocktail) && (
         <section style={{ marginTop: 56 }}>
           <h2 style={{ fontFamily: "var(--font-display), Georgia, serif" }}>Suggestions de dégustation</h2>
