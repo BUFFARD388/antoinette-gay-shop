@@ -388,7 +388,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
               en passant de <p> à <h2>). */}
           <h2 style={heroSousTitreLigne}>Gins artisanaux et locaux, distillés au nord de Lyon.</h2>
           <p style={{ ...heroSousTitreLigne, margin: "4px 0 0" }}>
-            Parfumés au genièvre et aux fruits frais du jardin.
+            Parfumés au genièvre et aux fruits frais.
           </p>
         </div>
 

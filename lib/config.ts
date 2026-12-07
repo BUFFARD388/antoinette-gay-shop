@@ -2,7 +2,7 @@
 
 export const NOM_MAISON = "Maison Antoinette Gay";
 export const ACCROCHE =
-  "Gins aromatisés artisanaux, distillés au nord de Lyon, au genièvre et aux fruits du jardin.";
+  "Gins aromatisés artisanaux, distillés au nord de Lyon, au genièvre et aux fruits frais.";
 
 export const DATE_LIVRAISON_PREVUE = "1er trimestre 2027";
 

@@ -282,7 +282,7 @@ export const produits: Produit[] = [
     metaDescription:
       "Un pastis artisanal à l'ancienne, 45 % vol., préparé au nord de Lyon. 100 bouteilles numérotées, à réserver gratuitement et sans engagement.",
     categorie: "Pastis",
-    ingredients: "Anis et plantes du jardin",
+    ingredients: "Anis et plantes aromatiques",
     description:
       "Notre pastis à l'ancienne, pensé pour l'apéritif : à servir allongé d'eau fraîche, avec beaucoup de glaçons. Son nom rappelle le Passage Gay, sur la colline de Fourvière, dont la Maison tient le sien. Recette et étiquette en cours de finalisation : l'aspect définitif de la bouteille peut encore évoluer.",
     prix: 3900,

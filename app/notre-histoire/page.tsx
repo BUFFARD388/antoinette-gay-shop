@@ -148,7 +148,7 @@ const CUVEES_RESUME = [
   },
   {
     slug: "pastis",
-    texte: "Un pastis à l'ancienne, à l'anis et aux plantes du jardin, en hommage au Passage Gay. 100 bouteilles numérotées.",
+    texte: "Un pastis à l'ancienne, à l'anis et aux plantes aromatiques, en hommage au Passage Gay. 100 bouteilles numérotées.",
   },
 ];
 
