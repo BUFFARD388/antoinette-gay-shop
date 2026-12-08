@@ -386,10 +386,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
               paragraphe. Style visuel inchangé (heroSousTitreLigne fixe déjà
               taille/graisse/marge en inline, donc aucun changement d'affichage
               en passant de <p> à <h2>). */}
-          <h2 style={heroSousTitreLigne}>Gins locaux, élaborés et distillés au nord de Lyon.</h2>
-          <p style={{ ...heroSousTitreLigne, margin: "4px 0 0" }}>
-            Distillés avec du genièvre et des fruits frais.
-          </p>
+          <h2 style={heroSousTitreLigne}>Élaborés et distillés au nord de Lyon avec du genièvre et des fruits frais.</h2>
         </div>
 
         <p style={heroNouveaute}>
