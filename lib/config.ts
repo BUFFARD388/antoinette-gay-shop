@@ -2,7 +2,7 @@
 
 export const NOM_MAISON = "Maison Antoinette Gay";
 export const ACCROCHE =
-  "Distillerie indépendante : gins distillés au nord de Lyon, avec du genèvre et des fruits frais.";
+  "Distillerie indépendante : gins distillés au nord de Lyon, avec du genièvre et des fruits frais.";
 
 export const DATE_LIVRAISON_PREVUE = "1er trimestre 2027";
 
