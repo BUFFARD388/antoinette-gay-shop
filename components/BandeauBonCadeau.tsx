@@ -31,8 +31,7 @@ export default function BandeauBonCadeau() {
         style={{ color: "inherit", textDecoration: "none" }}
       >
         <strong>Nouveau&nbsp;: Offrez un morceau d’histoire pour Noël&nbsp;!</strong>{" "}
-        Téléchargez notre bon cadeau exclusif pour réserver une bouteille des
-        4 premières cuvées de 2027 (Réservation à 0&nbsp;€).{" "}
+        Réservez à 0&nbsp;€ une bouteille numérotée, imprimez le bon cadeau et glissez-le sous le sapin&nbsp;: elle vous est remise début 2027.{" "}
         <span style={{ textDecoration: "underline", whiteSpace: "nowrap" }}>
           Découvrir&nbsp;→
         </span>

@@ -555,6 +555,24 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
         </div>
       </section>
 
+      <div style={{ textAlign: "center", marginTop: 48 }}>
+        <a
+          href="#formulaire"
+          style={{
+            display: "inline-block",
+            background: "#17301F",
+            color: "#F3ECDA",
+            padding: "14px 28px",
+            borderRadius: 4,
+            textDecoration: "none",
+            fontWeight: 600,
+            letterSpacing: "0.03em",
+          }}
+        >
+          Réserver ma bouteille (Gratuit)
+        </a>
+      </div>
+
       {/* Bloc "SEO local" ajouté le 14/09/2026 à la demande de Laurent : un
           court paragraphe de vrai texte visible, juste avant le formulaire
           de précommande, pour capter les recherches des Lyonnais sans faire
@@ -571,7 +589,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
           Installée au nord de Lyon, la Maison Antoinette Gay perpétue un héritage familial
           initié par Pierre puis Antoinette Gay au Passage Gay, sur la colline de Fourvière, en
           1861. Notre distillerie indépendante élabore aujourd&apos;hui des gins haut de gamme à
-          partir de baies de genièvre et de fruits frais de notre jardin. Que vous cherchiez un
+          partir de baies de genièvre et de fruits frais. Que vous cherchiez un
           gin original lyonnais à offrir pour la Fête des Lumières ou un dry gin français
           de caractère, réservez dès maintenant votre bouteille numérotée de notre première
           édition, expédiée dans toute la France.

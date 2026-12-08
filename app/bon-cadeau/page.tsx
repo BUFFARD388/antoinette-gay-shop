@@ -38,7 +38,7 @@ export default function PageBonCadeau() {
       </h1>
       <p style={{ fontSize: "1.1rem", lineHeight: 1.6 }}>
         Réservez dès maintenant une bouteille <strong>numérotée</strong> du tout premier tirage de la
-        Maison Antoinette Gay, distillé à Neuville-sur-Saône, puis offrez-la avec notre bon cadeau à
+        Maison Antoinette Gay (distillation à Neuville-sur-Saône), puis offrez-la avec notre bon cadeau à
         imprimer. Le numéro et la cuvée y sont inscrits : la bouteille est bien celle de la personne
         que vous gâtez.
       </p>
