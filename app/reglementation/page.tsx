@@ -91,8 +91,7 @@ export default function PageReglementation() {
       <section style={{ marginTop: 44 }}>
         <h2 style={titre}>Données personnelles</h2>
         <p style={paragraphe}>
-          Le formulaire de précommande collecte ton email et, si tu le renseignes, ton prénom et ton
-          téléphone, ainsi que la façon dont tu as connu la Maison et, pour un cadeau, le nom du destinataire. Ces informations servent uniquement à te recontacter au sujet de ta précommande et
+          Le formulaire de précommande collecte votre email et, si vous le renseignez, votre prénom et votre           téléphone, ainsi que la façon dont vous avez connu la Maison et, pour un cadeau, le nom du destinataire. Ces informations servent uniquement à vous recontacter au sujet de votre précommande et
           ne sont partagées avec aucun tiers. [À COMPLÉTER] Une politique de confidentialité complète
           (durée de conservation, droit d&apos;accès et de suppression RGPD) sera ajoutée avant l&apos;ouverture
           publique du site.
@@ -104,13 +103,13 @@ export default function PageReglementation() {
         <h2 style={titre}>Cookies et mesure d&apos;audience</h2>
         <p style={paragraphe}>
           La fréquentation du site est mesurée avec Vercel Web Analytics, qui fonctionne sans cookie et
-          sans identifier les visiteurs. Si tu l&apos;acceptes, des cookies publicitaires de Google (Google
+          sans identifier les visiteurs. Si vous l&apos;acceptez, des cookies publicitaires de Google (Google
           Ads) sont aussi déposés pour mesurer l&apos;efficacité de nos annonces, par exemple le nombre de
-          précommandes faites après un clic sur une annonce. Sans ton accord, aucun cookie publicitaire
-          n&apos;est déposé. Ton choix est mémorisé dans ton navigateur pendant 6 mois, et tu peux le modifier
+          précommandes faites après un clic sur une annonce. Sans votre accord, aucun cookie publicitaire
+          n&apos;est déposé. Votre choix est mémorisé dans votre navigateur pendant 6 mois, et vous pouvez le modifier
           à tout moment avec le lien « Gérer les cookies » en bas de chaque page. Seul un indicateur
-          technique indiquant que tu as confirmé ta majorité est conservé, sans durée de vie
-          publicitaire, pour ne pas te redemander ton âge à chaque visite.
+          technique indiquant que vous avez confirmé votre majorité est conservé, sans durée de vie
+          publicitaire, pour ne pas vous redemander votre âge à chaque visite.
         </p>
       </section>
 

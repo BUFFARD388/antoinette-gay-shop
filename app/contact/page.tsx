@@ -4,7 +4,7 @@ import Sceau from "@/components/Sceau";
 
 export const metadata = {
   title: `Contact — ${NOM_MAISON}`,
-  description: "Une question sur une cuvée, ta précommande ou la Maison ? Laurent te répond directement, par téléphone ou par email.",
+  description: "Une question sur une cuvée, votre précommande ou la Maison ? Laurent vous répond directement, par téléphone ou par email.",
   alternates: {
     canonical: "/contact",
   },
@@ -28,8 +28,8 @@ export default function PageContact() {
           Nous contacter
         </h1>
         <p style={intro}>
-          La Maison est une distillerie indépendante, à taille humaine — c&apos;est Laurent qui te répond
-          directement, que ce soit pour une question sur une cuvée, ta précommande, la livraison,
+          La Maison est une distillerie indépendante, à taille humaine — c&apos;est Laurent qui vous répond
+          directement, que ce soit pour une question sur une cuvée, votre précommande, la livraison,
           ou simplement pour échanger.
         </p>
         {/* Mention explicite ajoutée le 21/09/2026, même raisonnement que
@@ -56,7 +56,7 @@ export default function PageContact() {
       </section>
 
       <p style={note}>
-        Pour réserver ta bouteille, direction la{" "}
+        Pour réserver votre bouteille, direction la{" "}
         <Link href="/#formulaire" style={{ color: "#1F3D2E" }}>
           page d&apos;accueil
         </Link>{" "}

@@ -25,7 +25,7 @@ const ETAPES = [
   {
     periode: "Aujourd'hui",
     titre: "Précommande",
-    texte: "Tu réserves ta bouteille numérotée, sans paiement — juste ton email et ton choix de cuvée.",
+    texte: "Vous réservez votre bouteille numérotée, sans paiement — juste votre email et votre choix de cuvée.",
   },
   {
     periode: "2026 — début 2027",
@@ -40,7 +40,7 @@ const ETAPES = [
   {
     periode: `Livraison ${DATE_LIVRAISON_PREVUE}`,
     titre: "Expédition",
-    texte: "Tu es contacté·e par email pour finaliser et régler ta commande avant expédition.",
+    texte: "Vous êtes contacté·e par email pour finaliser et régler votre commande avant expédition.",
   },
 ];
 
@@ -203,15 +203,15 @@ const PHOTOS_BANDEAU = [
 const FAQ = [
   {
     q: "Est-ce que je suis débité·e maintenant ?",
-    r: "Non. Cette précommande ne prend aucun paiement. Elle sert à réserver ta place et à mesurer l'intérêt pour chaque cuvée avant le vrai lancement.",
+    r: "Non. Cette précommande ne prend aucun paiement. Elle sert à réserver votre place et à mesurer l'intérêt pour chaque cuvée avant le vrai lancement.",
   },
   {
     q: "Quand vais-je payer ?",
-    r: `Tu seras recontacté·e par email avant l'expédition (${DATE_LIVRAISON_PREVUE}) pour confirmer et régler ta commande. Aucun engagement ferme à ce stade.`,
+    r: `Vous serez recontacté·e par email avant l'expédition (${DATE_LIVRAISON_PREVUE}) pour confirmer et régler votre commande. Aucun engagement ferme à ce stade.`,
   },
   {
     q: "Le numéro de série m'engage-t-il à acheter ?",
-    r: "Non, c'est une réservation de priorité, pas un achat. Tu restes libre de ne pas donner suite au moment du vrai lancement.",
+    r: "Non, c'est une réservation de priorité, pas un achat. Vous restez libre de ne pas donner suite au moment du vrai lancement.",
   },
   {
     q: "Quels sont les frais de port ?",
@@ -230,7 +230,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
   const [envoiEnCours, setEnvoiEnCours] = useState(false);
   const [erreur, setErreur] = useState<string | null>(null);
   const [succes, setSucces] = useState<LigneConfirmee[] | null>(null);
-  // "Comment as-tu connu la Maison ?" + identifiant de parrainage (?ref=prenom
+  // "Comment avez-vous connu la Maison ?" + identifiant de parrainage (?ref=prenom
   // dans le lien reçu), ajoutés le 18/10/2026. Le ref est gardé le temps de
   // l'onglet (sessionStorage) pour survivre à un détour par une autre page ;
   // il n'est envoyé qu'avec la précommande, sur validation du formulaire.
@@ -303,15 +303,15 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
     setErreur(null);
 
     if (totalArticles === 0) {
-      setErreur("Choisis au moins une cuvée avant de valider ta précommande.");
+      setErreur("Choisissez au moins une cuvée avant de valider votre précommande.");
       return;
     }
     if (!ageConfirme) {
-      setErreur("Merci de confirmer que tu as 18 ans ou plus.");
+      setErreur("Merci de confirmer que vous avez 18 ans ou plus.");
       return;
     }
     if (cadeau && !destinataireNom.trim()) {
-      setErreur("Indique le prénom ou le nom de la personne à qui tu offres la bouteille.");
+      setErreur("Indiquez le prénom ou le nom de la personne à qui vous offrez la bouteille.");
       return;
     }
 
@@ -350,7 +350,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
       });
       setPanier({});
     } catch {
-      setErreur("Impossible de contacter le serveur. Vérifie ta connexion et réessaie.");
+      setErreur("Impossible de contacter le serveur. Vérifiez votre connexion et réessayez.");
     } finally {
       setEnvoiEnCours(false);
     }
@@ -568,7 +568,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
           Business est important pour la crédibilité du référencement local. */}
       <section style={{ marginTop: 48 }}>
         <p style={texteSeoLocal}>
-          Installée au nord de Lyon, la Maison Antoinette Gay perpétue le savoir-faire familial
+          Installée au nord de Lyon, la Maison Antoinette Gay perpétue un héritage familial
           initié par Pierre puis Antoinette Gay au Passage Gay, sur la colline de Fourvière, en
           1861. Notre distillerie indépendante élabore aujourd&apos;hui des gins haut de gamme à
           partir de baies de genièvre et de fruits frais de notre jardin. Que vous cherchiez un
@@ -607,7 +607,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
             <h2 style={{ fontFamily: "var(--font-display), Georgia, serif", marginTop: 0 }}>
               Précommande enregistrée{prenom ? `, ${prenom}` : ""} !
             </h2>
-            <p>Voici les numéros de série attribués à ta précommande :</p>
+            <p>Voici les numéros de série attribués à votre précommande :</p>
             <ul style={{ paddingLeft: 20 }}>
               {succes.map((ligne) => (
                 <li key={ligne.slug} style={{ marginBottom: 4 }}>
@@ -616,13 +616,13 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
               ))}
             </ul>
             <p style={{ fontSize: 14, color: "#3f5346" }}>
-              Ce numéro est celui qui sera gravé en « Lot N° » sur l'étiquette de ta bouteille.
+              Ce numéro est celui qui sera gravé en « Lot N° » sur l'étiquette de votre bouteille.
             </p>
             {cadeau && (
               <div style={boiteChoixCuvee}>
-                <strong>Ton bon cadeau</strong>
+                <strong>Votre bon cadeau</strong>
                 <span>
-                  Ton bon est déjà rempli avec la cuvée, le numéro et le nom du destinataire.
+                  Votre bon est déjà rempli avec la cuvée, le numéro et le nom du destinataire.
                   Ouvre-le, vérifie-le, puis imprime-le (ou enregistre-le en PDF) et offre-le.
                 </span>
                 <span style={{ display: "flex", flexDirection: "column", gap: 6 }}>
@@ -649,8 +649,8 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
             )}
 
             <p style={{ fontSize: 14, color: "#3f5346" }}>
-              Aucun paiement n'a été pris. Nous te recontacterons par email avant l'expédition
-              ({DATE_LIVRAISON_PREVUE}) pour confirmer et régler ta commande.
+              Aucun paiement n'a été pris. Nous vous recontacterons par email avant l'expédition
+              ({DATE_LIVRAISON_PREVUE}) pour confirmer et régler votre commande.
             </p>
           </div>
         ) : (
@@ -663,7 +663,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
               <p style={{ fontSize: 14, color: "#3f5346" }}>{texteRecap()}</p>
             ) : (
               <div style={boiteChoixCuvee}>
-                <strong>Première étape : choisis au moins une cuvée.</strong>
+                <strong>Première étape : choisissez au moins une cuvée.</strong>
                 <span>
                   Utilise les boutons + / − sur les cuvées ci-dessus, puis reviens ici pour valider.{" "}
                   <a href="#cuvees" style={lienCuvees}>
@@ -706,7 +706,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
             </div>
 
             <label style={champLabel}>
-              Comment as-tu connu la Maison ? (facultatif)
+              Comment avez-vous connu la Maison ? (facultatif)
               <select value={source} onChange={(e) => setSource(e.target.value)} style={{ ...champInput, background: "#fff" }}>
                 <option value="">— Choisir —</option>
                 {SOURCES_PRECOMMANDE.map((x) => (
@@ -756,11 +756,11 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
                         checked={livraisonDestinataire}
                         onChange={() => setLivraisonDestinataire(true)}
                       />
-                      <span>Directement chez le destinataire (nous te demanderons son adresse)</span>
+                      <span>Directement chez le destinataire (nous vous demanderons son adresse)</span>
                     </label>
                   </fieldset>
                   <p style={noteCadeau}>
-                    Le destinataire doit avoir 18 ans ou plus. Après validation, tu pourras télécharger le bon
+                    Le destinataire doit avoir 18 ans ou plus. Après validation, vous pourrez télécharger le bon
                     cadeau à imprimer, avec le numéro de la bouteille. Le règlement est demandé avant la remise ou
                     l&apos;envoi.
                   </p>
