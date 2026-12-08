@@ -62,10 +62,7 @@ export default function PageReglementation() {
             assimilé à un débit de boissons à emporter et nécessite cette licence.
           </li>
           <li>
-            <strong>Statut d&apos;entrepositaire agréé</strong> — délivré par la douane, il permet de
-            produire et expédier de l&apos;alcool en suspension de droits d&apos;accise. Dossier à déposer
-            auprès du bureau de douane compétent (identification de l&apos;entreprise, plans des locaux,
-            SIRET, garantie financière).
+            <strong>Statut d&apos;entrepositaire agréé</strong> — délivré par la douane, il permet de produire, détenir et expédier de l&apos;alcool en suspension de droits d&apos;accise. Statut obtenu en novembre 2026.
           </li>
           <li>
             <strong>Déclaration de vente à distance (VAD)</strong> — chaque envoi à un particulier
@@ -155,18 +152,13 @@ export default function PageReglementation() {
             <strong>Nom de domaine</strong> — {NOM_DOMAINE}
           </li>
           <li>
-            Pour la partie e-commerce (une fois le vrai paiement actif) : conditions générales de
-            vente, délais et modalités de livraison, droit de rétractation, médiateur de la
-            consommation. [À COMPLÉTER]
+            Les conditions générales de vente (livraison, droit de rétractation, médiation de la consommation) seront publiées ici avant l&apos;ouverture du paiement en ligne. À ce jour, la réservation est gratuite et sans engagement de paiement.
           </li>
         </ul>
       </section>
 
       <p style={avertissement}>
-        Cette page a une visée informative et ne constitue pas un avis juridique. Fais valider ce
-        dispositif — précommande sans paiement, puis passage à la vente réelle en 2027 — par un
-        professionnel (avocat, expert-comptable) avant l&apos;ouverture publique du site. Une question ?
-        Écris à <a href={`mailto:${EMAIL_CONTACT}`}>{EMAIL_CONTACT}</a>.
+        Cette page est donnée à titre d&apos;information et ne constitue pas un avis juridique. Une question ? Écrivez à <a href={`mailto:${EMAIL_CONTACT}`}>{EMAIL_CONTACT}</a>.
       </p>
 
       <p style={sources}>
