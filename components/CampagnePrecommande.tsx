@@ -397,7 +397,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
           <Link href="/produits/pastis" style={heroNouveauteLien}>
             L&apos;Apéro du Passage
           </Link>
-          , notre pastis à l&apos;ancienne (100 bouteilles numérotées).
+          , notre pastis (100 bouteilles numérotées).
         </p>
 
         <div style={heroReassurance}>

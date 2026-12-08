@@ -16,7 +16,7 @@ export const metadata = {
   // française"). Toutes les autres pages définissent leur propre titre.
   title: "Maison Antoinette Gay | Gin & Pastis, Distillerie indépendante",
   description:
-    "Distillerie indépendante au nord de Lyon : gins français de caractère et pastis à l'ancienne, distillés en petites séries. Précommandes ouvertes pour 2027 !",
+    "Distillerie indépendante au nord de Lyon : gins français de caractère et pastis, distillés en petites séries. Précommandes ouvertes pour 2027 !",
   alternates: {
     canonical: "/",
   },
