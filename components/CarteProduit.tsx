@@ -186,7 +186,7 @@ const mentionStyle: React.CSSProperties = {
 };
 
 // Sous-titre SEO ajouté le 14/09/2026 : reprend de vrais mots-clés recherchés
-// (ex: "Gin Artisanal au Raisin Fragola") directement dans le <h3> visible,
+// (ex: "Gin au Raisin Fragola") directement dans le <h3> visible,
 // sur sa propre ligne et en plus petit/discret pour ne pas nuire à la
 // lisibilité du nom de la cuvée qui reste la première chose lue.
 const sousTitreH3: React.CSSProperties = {

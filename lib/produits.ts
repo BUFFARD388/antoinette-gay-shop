@@ -97,7 +97,7 @@ export type Produit = {
   nom: string;
   cuvee: string;
   mention?: string; // ex: "Permanent au raisin fragola" — statut de disponibilité, affiché sous le nom
-  sousTitreSEO?: string; // ex: "Gin Artisanal au Raisin Fragola" — affiché juste sous le nom, dans le <h3>
+  sousTitreSEO?: string; // ex: "Gin au Raisin Fragola" — affiché juste sous le nom, dans le <h3>
   // de la carte produit et le <h1> de la fiche produit, pour enrichir ces titres avec de vrais mots-clés
   // recherchés (ajouté le 14/09/2026 à la demande de Laurent, suite à des conseils SEO reçus).
   metaTitle?: string; // <title> de la fiche produit (SEO) — sinon titre généré automatiquement par app/produits/[slug]/page.tsx
@@ -127,7 +127,7 @@ export const produits: Produit[] = [
     slug: "fragola",
     nom: "Le Jardin de l'Angélique",
     cuvee: "Cuvée I",
-    sousTitreSEO: "Gin Artisanal au Raisin Fragola",
+    sousTitreSEO: "Gin au Raisin Fragola",
     mention: "Fragola de notre jardin",
     metaTitle: "Gin au Raisin Fragola | Le Jardin de l'Angélique",
     metaDescription:
@@ -179,7 +179,7 @@ export const produits: Produit[] = [
     mention: "Le secret du printemps",
     metaTitle: "Gin à la Rhubarbe | Le Secret d'Antoinette - Lyon",
     metaDescription:
-      "Un gin artisanal à la rhubarbe et au genièvre distillé au nord de Lyon. Découvrez la fraîcheur acidulée de notre cuvée saisonnière exclusive.",
+      "Un gin à la rhubarbe et au genièvre distillé au nord de Lyon. Découvrez la fraîcheur acidulée de notre cuvée saisonnière exclusive.",
     categorie: "Gin aromatisé",
     ingredients: "Rhubarbe et genièvre",
     description:
@@ -276,11 +276,11 @@ export const produits: Produit[] = [
     slug: "pastis",
     nom: "L'Apéro du Passage",
     cuvee: "Cuvée IV",
-    sousTitreSEO: "Pastis Artisanal à l'Ancienne (Lyon)",
+    sousTitreSEO: "Pastis à l'Ancienne (Lyon)",
     mention: "Le pastis à l'ancienne",
-    metaTitle: "Pastis Artisanal à l'Ancienne | L'Apéro du Passage - Lyon",
+    metaTitle: "Pastis à l'Ancienne | L'Apéro du Passage - Lyon",
     metaDescription:
-      "Un pastis artisanal à l'ancienne, 45 % vol., préparé au nord de Lyon. 100 bouteilles numérotées, à réserver gratuitement et sans engagement.",
+      "Un pastis à l'ancienne, 45 % vol., préparé au nord de Lyon. 100 bouteilles numérotées, à réserver gratuitement et sans engagement.",
     categorie: "Pastis",
     ingredients: "Anis et plantes aromatiques",
     description:

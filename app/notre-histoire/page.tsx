@@ -10,10 +10,10 @@ import PhotoZoom from "@/components/PhotoZoom";
 // très présents dans le texte réel de la page ci-dessous.
 export const metadata = {
   // Titre et description remplacés le 07/10/2026 à la demande de Laurent
-  // (conseils SEO : "gin artisanal français", héritage lyonnais).
-  title: "Notre Histoire | De Fourvière au Gin Artisanal Français",
+  // (conseils SEO : "gin français", héritage lyonnais).
+  title: "Notre Histoire | De Fourvière au Gin Français, Distillerie Indépendante",
   description:
-    "Découvrez l'héritage de la Maison Antoinette Gay, de la Tour Métallique de Fourvière en 1892 à notre atelier de distillation artisanale lyonnais.",
+    "Découvrez l'héritage de la Maison Antoinette Gay, de la Tour Métallique de Fourvière en 1892 à notre distillerie indépendante lyonnaise.",
   alternates: {
     canonical: "/notre-histoire",
   },
@@ -261,7 +261,7 @@ export default function PageHistoire() {
         </p>
         <p style={{ ...paragraphe, marginTop: 16 }}>
           Plus d&apos;un siècle plus tard, nous voulons faire renaître cette histoire de famille.
-          C&apos;est le sens de la Maison Antoinette Gay, distillerie artisanale au nord de Lyon :
+          C&apos;est le sens de la Maison Antoinette Gay, distillerie indépendante au nord de Lyon :
           donner une nouvelle vie, dans chaque bouteille, au nom de celle qui a rendu possible la
           Tour Métallique et à l&apos;esprit d&apos;accueil du Passage Gay.
         </p>
@@ -307,21 +307,19 @@ export default function PageHistoire() {
                 Pauline, la fille d&apos;Antoinette, est devenue mon arrière-grand-mère. C&apos;est
                 sa fille, Lauraine, qui m&apos;a élevé. En retrouvant les vieilles photos de famille
                 oubliées dans un tiroir, une évidence m&apos;a frappé : cette histoire lyonnaise
-                méritait de revivre. En perpétuant cet héritage lyonnais, mon ambition est de façonner un gin et pastis artisanal français d&apos;exception, que je veux faire reconnaître comme un gin et pastis original haut de gamme par les amateurs de spiritueux
+                méritait de revivre. En perpétuant cet héritage lyonnais, mon ambition est de façonner un gin et un pastis français d&apos;exception, que je veux faire reconnaître comme un gin et pastis original haut de gamme par les amateurs de spiritueux
                 fins.
               </p>
               <p style={{ ...citationTexte, marginTop: 16 }}>
-                Amateur de spiritueux, j&apos;ai voulu faire infuser cet héritage familial dans des
-                produits artisanaux. Sans formation initiale, j&apos;apprends l&apos;art de la
+                Amateur de spiritueux, j&apos;ai voulu faire infuser cet héritage familial dans les spiritueux de ma distillerie indépendante. Sans formation initiale, j&apos;apprends l&apos;art de la
                 distillation essai après essai, cuvée après cuvée, à l&apos;aide de mon alambic à
                 colonne à plateaux et de mon panier à gin. De la sélection rigoureuse de l&apos;alcool
                 surfin à l&apos;infusion délicate des fruits frais dans mon alambic, chaque étape
-                est pensée pour hisser mes cuvées parmi ce qui se fait de meilleur en gin et pastis français
-                artisanal.
+                est pensée pour hisser mes cuvées parmi ce qui se fait de meilleur en gin et pastis français.
               </p>
               <p style={{ ...citationTexte, marginTop: 16 }}>
                 Mon but ? Vous proposer un gin et pastis d&apos;exception, distillé au nord de Lyon avec le
-                genièvre, l&apos;anis et les fruits frais de mon jardin.
+                genièvre, l&apos;anis et les fruits frais.
               </p>
             </div>
             <p style={{ ...signatureNom, margin: "16px 0 0 0" }}>— Laurent, Fondateur</p>

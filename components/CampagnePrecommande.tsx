@@ -376,17 +376,17 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
               principe que sousTitreSEO sur les produits, voir
               CarteProduit.tsx) : le H1 ne portait jusque-là que le nom de la
               marque, sans indiquer l'activité — mot-clé réel et visible. */}
-          <span style={heroSousTitreH1}>Distillerie de Gin et Pastis Artisanaux à Lyon</span>
+          <span style={heroSousTitreH1}>Distillerie indépendante de Gin et Pastis à Lyon</span>
         </h1>
 
         <div style={{ marginTop: 10 }}>
           {/* Passé de <p> à <h2> le 21/09/2026 : c'est la phrase la plus
-              riche en mots-clés réels de la page (Lyon, gins artisanaux) —
+              riche en mots-clés réels de la page (Lyon, gins) —
               lui donner un vrai poids de sous-titre plutôt qu'un simple
               paragraphe. Style visuel inchangé (heroSousTitreLigne fixe déjà
               taille/graisse/marge en inline, donc aucun changement d'affichage
               en passant de <p> à <h2>). */}
-          <h2 style={heroSousTitreLigne}>Gins artisanaux et locaux, distillés au nord de Lyon.</h2>
+          <h2 style={heroSousTitreLigne}>Gins locaux, distillés au nord de Lyon.</h2>
           <p style={{ ...heroSousTitreLigne, margin: "4px 0 0" }}>
             Parfumés au genièvre et aux fruits frais.
           </p>
@@ -570,7 +570,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
         <p style={texteSeoLocal}>
           Installée au nord de Lyon, la Maison Antoinette Gay perpétue le savoir-faire familial
           initié par Pierre puis Antoinette Gay au Passage Gay, sur la colline de Fourvière, en
-          1861. Notre distillerie artisanale élabore aujourd&apos;hui des gins haut de gamme à
+          1861. Notre distillerie indépendante élabore aujourd&apos;hui des gins haut de gamme à
           partir de baies de genièvre et de fruits frais de notre jardin. Que vous cherchiez un
           gin original lyonnais à offrir pour la Fête des Lumières ou un dry gin français
           de caractère, réservez dès maintenant votre bouteille numérotée de notre première

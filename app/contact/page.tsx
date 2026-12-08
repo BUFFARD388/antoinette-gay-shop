@@ -28,7 +28,7 @@ export default function PageContact() {
           Nous contacter
         </h1>
         <p style={intro}>
-          La Maison est encore artisanale et à taille humaine — c&apos;est Laurent qui te répond
+          La Maison est une distillerie indépendante, à taille humaine — c&apos;est Laurent qui te répond
           directement, que ce soit pour une question sur une cuvée, ta précommande, la livraison,
           ou simplement pour échanger.
         </p>
@@ -36,7 +36,7 @@ export default function PageContact() {
             components/Pied.tsx : commune réelle + "métropole de Lyon" en
             toutes lettres. */}
         <p style={{ ...intro, marginTop: 10, fontSize: 13.5, color: "#5b6f63" }}>
-          Notre distillerie artisanale est basée à Neuville-sur-Saône, dans la métropole de Lyon.
+          Notre distillerie indépendante est basée à Neuville-sur-Saône, dans la métropole de Lyon.
         </p>
       </header>
 

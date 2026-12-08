@@ -12,16 +12,16 @@ import { NOM_MAISON, ACCROCHE, URL_SITE, ADRESSE_MAISON, TELEPHONE_CONTACT, INST
 export const metadata = {
   metadataBase: new URL(URL_SITE),
   // Titre et description de la page d'accueil remplacés le 07/10/2026 à la
-  // demande de Laurent (conseils SEO : "gin artisanal Lyon", "distillerie
+  // demande de Laurent (conseils SEO : "gin Lyon", "distillerie
   // française"). Toutes les autres pages définissent leur propre titre.
-  title: "Maison Antoinette Gay | Gin & Pastis Artisanaux Lyon",
+  title: "Maison Antoinette Gay | Gin & Pastis, Distillerie indépendante",
   description:
-    "Distillerie artisanale au nord de Lyon : gins français de caractère et pastis à l'ancienne, distillés en petites séries. Précommandes ouvertes pour 2027 !",
+    "Distillerie indépendante au nord de Lyon : gins français de caractère et pastis à l'ancienne, distillés en petites séries. Précommandes ouvertes pour 2027 !",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: `${NOM_MAISON} — Gin et pastis artisanaux de Lyon`,
+    title: `${NOM_MAISON} — Gin et pastis, distillerie indépendante`,
     description: ACCROCHE,
     url: URL_SITE,
     siteName: NOM_MAISON,
@@ -31,7 +31,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${NOM_MAISON} — Gin et pastis artisanaux de Lyon`,
+    title: `${NOM_MAISON} — Gin et pastis, distillerie indépendante`,
     description: ACCROCHE,
     images: ["/images/hero-vue-tour.jpg"],
   },

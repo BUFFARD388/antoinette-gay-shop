@@ -22,7 +22,7 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
     // metaTitle / metaDescription (lib/produits.ts) : titres et descriptions
     // SEO fournis par Laurent le 07/10/2026 pour les 3 cuvées ; le coffret
     // garde le titre et la description générés automatiquement.
-    title: produit.metaTitle ?? `${produit.nom} — Gin artisanal ${produit.cuvee} | ${NOM_MAISON}`,
+    title: produit.metaTitle ?? `${produit.nom} — Gin ${produit.cuvee} | ${NOM_MAISON}`,
     description: produit.metaDescription ?? produit.description,
     alternates: {
       canonical: `/produits/${produit.slug}`,

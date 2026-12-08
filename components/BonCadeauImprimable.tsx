@@ -150,7 +150,7 @@ export default function BonCadeauImprimable() {
                 MAISON ANTOINETTE GAY
               </div>
               <div className="bc-abs" style={{ top: "25.8mm", fontSize: "5.2pt", letterSpacing: "0.27em", color: OR }}>
-                DISTILLERIE ARTISANALE · NORD LYONNAIS
+                DISTILLERIE INDÉPENDANTE · NORD LYONNAIS
               </div>
               <div className="bc-abs" style={{ top: "29mm", fontSize: "30pt", fontStyle: "italic", fontWeight: 500, lineHeight: 1.1, color: OR }}>
                 Bon cadeau

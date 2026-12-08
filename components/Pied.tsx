@@ -32,7 +32,7 @@ export default function Pied() {
         </a>
       </nav>
       <p style={{ margin: "4px 0" }}>
-        {NOM_MAISON} — Distillerie artisanale, au nord de Lyon.
+        {NOM_MAISON} — Distillerie indépendante, au nord de Lyon.
       </p>
       {/* Mention explicite ajoutée le 21/09/2026 : la commune réelle +
           "métropole de Lyon" en toutes lettres, pour les recherches qui
