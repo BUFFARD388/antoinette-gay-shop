@@ -104,7 +104,8 @@ export default function PageProduit({ params }: { params: { slug: string } }) {
         ← Retour aux cuvées
       </Link>
 
-      <div style={{ display: "grid", gridTemplateColumns: "220px 1fr", gap: 32, marginTop: 24 }}>
+      <div className="produit-grille">
+        <style>{`.produit-grille{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;margin-top:24px}.produit-grille>*{min-width:0}@media (max-width:640px){.produit-grille{grid-template-columns:minmax(0,1fr);gap:20px}}`}</style>
         {produit.photos && produit.photos.length > 0 ? (
           <GalerieProduit photos={produit.photos} nom={produit.nom} genereParIA={produit.photosGenereesParIA} />
         ) : (
