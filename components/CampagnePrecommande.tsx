@@ -376,7 +376,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
               principe que sousTitreSEO sur les produits, voir
               CarteProduit.tsx) : le H1 ne portait jusque-là que le nom de la
               marque, sans indiquer l'activité — mot-clé réel et visible. */}
-          <span style={heroSousTitreH1}>Distillerie indépendante de Gin et Pastis à Lyon</span>
+          <span style={heroSousTitreH1}>Distillerie indépendante de Gin et Pastis au nord de Lyon</span>
         </h1>
 
         <div style={{ marginTop: 10 }}>
@@ -386,7 +386,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
               paragraphe. Style visuel inchangé (heroSousTitreLigne fixe déjà
               taille/graisse/marge en inline, donc aucun changement d'affichage
               en passant de <p> à <h2>). */}
-          <h2 style={heroSousTitreLigne}>Gins locaux, distillés au nord de Lyon.</h2>
+          <h2 style={heroSousTitreLigne}>Gins locaux, élaborés au nord de Lyon.</h2>
           <p style={{ ...heroSousTitreLigne, margin: "4px 0 0" }}>
             Parfumés au genièvre et aux fruits frais.
           </p>
