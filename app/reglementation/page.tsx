@@ -44,8 +44,7 @@ export default function PageReglementation() {
       <section style={{ marginTop: 24 }}>
         <h2 style={titre}>Pourquoi une précommande sans paiement</h2>
         <p style={paragraphe}>
-          Vendre de l&apos;alcool en France, y compris en ligne, nécessite un permis d&apos;exploitation
-          (licence de vente à emporter) ainsi que le statut d&apos;<strong>entrepositaire agréé</strong> auprès
+          Produire et vendre de l&apos;alcool en France nécessite le statut d&apos;<strong>entrepositaire agréé</strong> auprès
           de la douane, qui autorise à produire, détenir et expédier des boissons soumises à accise. Ce
           statut a été obtenu en novembre 2026, et la production ne démarrera qu&apos;une fois l&apos;alambic installé et
           l&apos;atelier prêt, courant 2027. C&apos;est pourquoi la précommande actuelle ne prend aucun
@@ -58,8 +57,7 @@ export default function PageReglementation() {
         <h2 style={titre}>Le cadre légal de la vente d&apos;alcool en ligne</h2>
         <ul style={liste}>
           <li>
-            <strong>Permis d&apos;exploitation</strong> — un site marchand d&apos;alcool est juridiquement
-            assimilé à un débit de boissons à emporter et nécessite cette licence.
+            <strong>Licence et permis d&apos;exploitation</strong> — la Maison vend uniquement sa propre production, expédiée ou retirée sur place, sans consommation sur place. Cette vente directe par le producteur ne relève pas de la licence de débit de boissons, ni du permis d&apos;exploitation, formation exigée pour la vente à consommer sur place.
           </li>
           <li>
             <strong>Statut d&apos;entrepositaire agréé</strong> — délivré par la douane, il permet de produire, détenir et expédier de l&apos;alcool en suspension de droits d&apos;accise. Statut obtenu en novembre 2026.
