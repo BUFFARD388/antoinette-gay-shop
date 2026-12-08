@@ -91,10 +91,30 @@ export default function PageReglementation() {
       <section style={{ marginTop: 44 }}>
         <h2 style={titre}>Données personnelles</h2>
         <p style={paragraphe}>
-          Le formulaire de précommande collecte votre email et, si vous le renseignez, votre prénom et votre           téléphone, ainsi que la façon dont vous avez connu la Maison et, pour un cadeau, le nom du destinataire. Ces informations servent uniquement à vous recontacter au sujet de votre précommande et
-          ne sont partagées avec aucun tiers. [À COMPLÉTER] Une politique de confidentialité complète
-          (durée de conservation, droit d&apos;accès et de suppression RGPD) sera ajoutée avant l&apos;ouverture
-          publique du site.
+          Cette rubrique explique quelles donn&eacute;es personnelles sont collect&eacute;es sur ce site, pourquoi, combien de temps elles sont conserv&eacute;es et comment exercer vos droits. Le responsable du traitement est {NOM_MAISON}, {DIRECTEUR_PUBLICATION}, entreprise individuelle (SIREN {SIREN}), {ADRESSE_MAISON}.
+        </p>
+        <p style={paragraphe}><strong>Donn&eacute;es collect&eacute;es</strong></p>
+        <ul style={liste}>
+          <li>Formulaire de pr&eacute;commande : votre adresse email (obligatoire), votre pr&eacute;nom et votre num&eacute;ro de t&eacute;l&eacute;phone (facultatifs), la fa&ccedil;on dont vous avez connu la Maison (facultatif), les cuv&eacute;es et quantit&eacute;s r&eacute;serv&eacute;es, les num&eacute;ros de s&eacute;rie attribu&eacute;s et, pour un cadeau, le nom de la personne &agrave; qui la bouteille est offerte.</li>
+          <li>Majorit&eacute; : la case de confirmation d&apos;&acirc;ge atteste que vous avez 18 ans ou plus ; un indicateur technique est conserv&eacute; dans votre navigateur pour ne pas vous le redemander &agrave; chaque visite. Le site est r&eacute;serv&eacute; aux personnes majeures.</li>
+          <li>Messages : si vous nous &eacute;crivez par email, nous conservons votre message et notre r&eacute;ponse.</li>
+          <li>Paiement : la pr&eacute;commande ne demande aucun paiement. Lorsque vous payez en ligne, le r&egrave;glement est trait&eacute; par Stripe : la Maison ne re&ccedil;oit ni ne conserve votre num&eacute;ro de carte bancaire.</li>
+        </ul>
+        <p style={paragraphe}><strong>Pourquoi, et sur quelle base</strong></p>
+        <ul style={liste}>
+          <li>Enregistrer votre r&eacute;servation, attribuer vos num&eacute;ros de s&eacute;rie et vous recontacter avant l&apos;exp&eacute;dition : mesures pr&eacute;contractuelles prises &agrave; votre demande.</li>
+          <li>Vous &eacute;crire au sujet de votre pr&eacute;commande et du lancement : votre consentement, donn&eacute; en cochant la case du formulaire.</li>
+          <li>Mesurer l&apos;efficacit&eacute; de nos annonces Google Ads : votre consentement, donn&eacute; ou refus&eacute; dans le bandeau cookies.</li>
+          <li>Respecter nos obligations l&eacute;gales (comptabilit&eacute;, obligations fiscales et douani&egrave;res li&eacute;es &agrave; la vente d&apos;alcool) : obligation l&eacute;gale.</li>
+        </ul>
+        <p style={paragraphe}>
+          <strong>Qui re&ccedil;oit vos donn&eacute;es.</strong> Elles sont destin&eacute;es &agrave; la Maison Antoinette Gay. Elles ne sont ni vendues ni c&eacute;d&eacute;es &agrave; des tiers &agrave; des fins commerciales. Seuls nos prestataires techniques y acc&egrave;dent, pour faire fonctionner le site : h&eacute;bergement (Vercel), base de donn&eacute;es (Supabase), envoi des emails, paiement (Stripe), mesure d&apos;audience et publicit&eacute; (Vercel Web Analytics et Google Ads, selon votre choix sur les cookies). Certains de ces prestataires peuvent traiter des donn&eacute;es en dehors de l&apos;Union europ&eacute;enne, avec les garanties pr&eacute;vues par le RGPD (clauses contractuelles types ou cadre de protection des donn&eacute;es entre l&apos;Union europ&eacute;enne et les &Eacute;tats-Unis).
+        </p>
+        <p style={paragraphe}>
+          <strong>Combien de temps.</strong> Les donn&eacute;es de pr&eacute;commande sont conserv&eacute;es jusqu&apos;&agrave; trois ans apr&egrave;s notre dernier contact avec vous, puis supprim&eacute;es ou anonymis&eacute;es ; vous pouvez demander leur suppression &agrave; tout moment. Les documents li&eacute;s &agrave; une vente (factures, comptabilit&eacute;) sont conserv&eacute;s dix ans, conform&eacute;ment &agrave; la loi. Les cookies et indicateurs techniques sont d&eacute;crits dans la rubrique suivante.
+        </p>
+        <p style={paragraphe}>
+          <strong>Vos droits.</strong> Vous pouvez demander l&apos;acc&egrave;s &agrave; vos donn&eacute;es, leur rectification, leur effacement, la limitation ou l&apos;opposition &agrave; leur traitement, leur portabilit&eacute;, retirer votre consentement &agrave; tout moment et d&eacute;finir des directives sur le sort de vos donn&eacute;es apr&egrave;s votre d&eacute;c&egrave;s. &Eacute;crivez &agrave; maisonantoinettegay@gmail.com : nous r&eacute;pondons dans un d&eacute;lai d&apos;un mois. Si vous estimez que vos droits ne sont pas respect&eacute;s, vous pouvez saisir la CNIL (cnil.fr).
         </p>
       </section>
 
