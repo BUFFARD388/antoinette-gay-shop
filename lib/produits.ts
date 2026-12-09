@@ -284,29 +284,23 @@ export const produits: Produit[] = [
     categorie: "Pastis",
     ingredients: "Anis et plantes aromatiques",
     description:
-      "Notre pastis, pensé pour l'apéritif : à servir allongé d'eau fraîche, avec beaucoup de glaçons. Son nom rappelle le Passage Gay, sur la colline de Fourvière, dont la Maison tient le sien. Recette et étiquette en cours de finalisation : l'aspect définitif de la bouteille peut encore évoluer.",
+      "Notre pastis, pensé pour l'apéritif : à servir allongé d'eau fraîche, avec beaucoup de glaçons. Son nom rappelle le Passage Gay, sur la colline de Fourvière, dont la Maison tient le sien. Chaque bouteille est numérotée (100 exemplaires) et porte au dos l'histoire de la famille Gay. Recette en cours de finalisation : l'étiquette peut encore évoluer légèrement.",
     prix: 3900,
     stripePriceId: "price_REMPLACER_PASTIS",
-    image: "/images/pastis.jpg",
+    image: "/images/pastis-apero-passage-face.jpg",
     degre: 45,
     format: "70cl",
     type: "cuvee",
     editionLimitee: 100,
     accent: "#8a5a2b",
-    photos: ["/images/pastis.jpg"],
-    photosGenereesParIA: true, // visuel généré par IA : à remplacer par une vraie photo dès que la bouteille existe
-    // Cuvée IV ajoutée le 27/11/2026 à la demande de Laurent : pastis à 45 % vol.,
-    // 70 cl, 39 €, 100 bouteilles numérotées (compteur propre au slug "pastis"
-    // dans precommande_compteurs, créé automatiquement par creer_precommande à
-    // la première précommande). Pas encore de vraie photo (bouteille Gerardino
-    // pas reçue) : sans `photos`, la fiche affiche le sceau. À remplacer par
-    // de vraies photos dès que la bouteille étiquetée existe.
+    photos: ["/images/pastis-apero-passage-face.jpg", "/images/pastis-apero-passage-dos.jpg"],
+    // Vraies photos de la bouteille (face et dos), ajoutees le 09/12/2026 ; a refaire au printemps.
   },
   {
     slug: "coffret-decouverte",
     nom: "Coffret Découverte",
     cuvee: "Les trois cuvées",
-    categorie: "Coffret de gins aromatisés",
+    categorie: "Coffret de gins distillés",
     ingredients: "Le Jardin de l'Angélique, Le Secret d'Antoinette, Le Vœu d'Antoinette",
     description:
       "Les trois gins de la Maison en format 20cl, pour découvrir les premières cuvées de gin — Le Jardin de l'Angélique, Le Secret d'Antoinette, Le Vœu d'Antoinette.",
