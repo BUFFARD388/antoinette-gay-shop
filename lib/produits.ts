@@ -284,7 +284,7 @@ export const produits: Produit[] = [
     categorie: "Pastis",
     ingredients: "Anis et plantes aromatiques",
     description:
-      "Notre pastis, pensé pour l'apéritif : à servir allongé d'eau fraîche, avec beaucoup de glaçons. Son nom rappelle le Passage Gay, sur la colline de Fourvière, dont la Maison tient le sien. Chaque bouteille est numérotée (100 exemplaires) et porte au dos l'histoire de la famille Gay. Recette en cours de finalisation : l'étiquette peut encore évoluer légèrement.",
+      "Notre pastis, pensé pour l'apéritif : à servir allongé d'eau fraîche, avec beaucoup de glaçons. Son nom rappelle le Passage Gay, sur la colline de Fourvière, dont la Maison tient le sien. Chaque bouteille est numérotée (100 exemplaires) et porte au dos l'histoire de la famille Gay.",
     prix: 3900,
     stripePriceId: "price_REMPLACER_PASTIS",
     image: "/images/pastis-apero-passage-face.jpg",
