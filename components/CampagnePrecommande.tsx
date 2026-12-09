@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import RappelBonCadeau from "./RappelBonCadeau";
 import type { Produit } from "@/lib/produits";
 import CarteProduit from "@/components/CarteProduit";
 import PhotoZoom from "@/components/PhotoZoom";
@@ -425,6 +426,7 @@ export default function CampagnePrecommande({ produits, compteursInitiaux }: Pro
           Réservez à 0 € et recevez votre invitation exclusive pour la récupérer à la distillerie lors de notre
           soirée de lancement début 2027. (Option de livraison à domicile disponible).
         </p>
+        <RappelBonCadeau />
       </header>
 
       {/* Timeline */}
