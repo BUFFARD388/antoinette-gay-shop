@@ -102,7 +102,7 @@ export type Produit = {
   // recherchés (ajouté le 14/09/2026 à la demande de Laurent, suite à des conseils SEO reçus).
   metaTitle?: string; // <title> de la fiche produit (SEO) — sinon titre généré automatiquement par app/produits/[slug]/page.tsx
   metaDescription?: string; // meta description de la fiche produit (SEO) — sinon la description du produit
-  categorie: string; // ex: "Gin aromatisé" — la famille de spiritueux, affichée à côté de la cuvée
+  categorie: string; // ex: "Gin distillé" — la famille de spiritueux, affichée à côté de la cuvée
   ingredients: string; // ex: "Raisin fragola rouge et genièvre" — repris du recto de l'étiquette
   description: string;
   prix: number; // en centimes — 42€/70cl, coffret 59€ (mis à jour le 02/09/2026)
@@ -132,7 +132,7 @@ export const produits: Produit[] = [
     metaTitle: "Gin au Raisin Fragola | Le Jardin de l'Angélique",
     metaDescription:
       "Un gin original français distillé au raisin fragola rouge de notre jardin. Une cuvée aux notes de fraises des bois inspirée des cures de Fourvière.",
-    categorie: "Gin aromatisé",
+    categorie: "Gin distillé",
     ingredients: "Raisin fragola rouge et genièvre",
     description:
       "Gin distillé à partir de raisin fragola rouge de notre jardin, vendangé tardivement, et de genièvre — une variété rare qui apporte un vrai goût de fraise des bois. Un clin d'œil aux « cures de raisin » qu'inventait déjà Pierre Gay sur la colline de Fourvière, il y a plus d'un siècle.",
@@ -180,7 +180,7 @@ export const produits: Produit[] = [
     metaTitle: "Gin à la Rhubarbe | Le Secret d'Antoinette - Lyon",
     metaDescription:
       "Un gin à la rhubarbe et au genièvre distillé au nord de Lyon. Découvrez la fraîcheur acidulée de notre cuvée saisonnière exclusive.",
-    categorie: "Gin aromatisé",
+    categorie: "Gin distillé",
     ingredients: "Rhubarbe et genièvre",
     description:
       "Gin distillé à la rhubarbe et au genièvre. La fraîcheur acidulée d'un jardin au nord de Lyon — le même nord lyonnais où poussait déjà, un siècle plus tôt, celui d'Antoinette.",
@@ -228,7 +228,7 @@ export const produits: Produit[] = [
     metaTitle: "Gin aux Épices Douces | Le Vœu d'Antoinette - Lyon",
     metaDescription:
       "Un gin lyonnais puissant aux épices douces et à la pomme gourmande, créé en hommage au 8 décembre et aux lumignons de la Fête des Lumières.",
-    categorie: "Gin aromatisé",
+    categorie: "Gin distillé",
     ingredients: "Épices douces, pomme et genièvre",
     description:
       "Un gin aux épices douces très puissantes, où le genièvre est poussé au maximum. La pomme apporte la gourmandise pour en faire un gin chaleureux, pensé pour les soirées du 8 décembre, quand Lyon s'illumine pour la Fête des Lumières.",
