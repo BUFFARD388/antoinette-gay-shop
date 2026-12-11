@@ -3,3 +3,9 @@ node_modules/
 .env.local
 .vercel
 *.tsbuildinfo
+
+# sauvegardes et scripts de modification locaux
+*.bak*
+patch-*.js
+diag-*.js
+Nouveau Document.txt
