@@ -14,7 +14,7 @@ export const metadata = {
   // Titre et description de la page d'accueil remplacés le 07/10/2026 à la
   // demande de Laurent (conseils SEO : "gin Lyon", "distillerie
   // française"). Toutes les autres pages définissent leur propre titre.
-  title: "Maison Antoinette Gay | Gin & Pastis, Distillerie indépendante",
+  title: "Maison Antoinette Gay | Gin & Pastis, distillerie au nord de Lyon",
   description:
     "Distillerie indépendante au nord de Lyon : gins français de caractère et pastis, distillés en petites séries. Précommandes ouvertes pour 2027 !",
   alternates: {
